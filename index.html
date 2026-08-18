@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAME//MODE — игры для PS5 и PS4</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="nav">
+            <a href="#" class="logo">GAME//MODE.STORE</a>
+            <div class="nav-links">
+                <a href="#" class="nav-link">Новинки</a>
+                <a href="#" class="nav-link">PS5</a>
+                <a href="#" class="nav-link">PS4</a>
+            </div>
+            <div class="cart" id="cartButton">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count">Корзина · 0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">В центре внимания · PS5</div>
+                <h1 class="hero-title">GAME//MODE</h1>
+                <p class="hero-description">Откройте новую коллекцию игр — цифровые коды для PS5 и PS4 приходят мгновенно.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Перейти в каталог</button>
+                    <button class="btn btn-secondary">Подробнее</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="video-placeholder">
+                    <span>🎬 ВИДЕО ЗАГЛУШКА</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="coming-soon">
+            <h2 class="section-title">Игры, которые скоро появятся в нашем каталоге:</h2>
+            <div class="section-subtitle">Скоро в продаже</div>
+            <div class="coming-soon-grid">
+                <div class="game-card coming-card">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHHQ3FC-g2VtNJuK68aUyNWSLsU0d_9-eYszGtBN6HRw&s=10" alt="EA Sports FC 2027">
+                        <div class="coming-badge">Скоро</div>
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Спорт</div>
+                        <h3 class="game-title">EA Sports FC 2027</h3>
+                        <div class="game-price">6 990 ₽</div>
+                        <button class="add-to-cart">Уведомить</button>
+                    </div>
+                </div>
+                <div class="game-card coming-card">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD3J9FbscSOfMd1A_AoAZqKgWGnGVtatBlCTiJ1LRxfg&s=10" alt="GTA VI">
+                        <div class="coming-badge">Скоро</div>
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Экшен</div>
+                        <h3 class="game-title">GTA VI</h3>
+                        <div class="game-price">7 990 ₽</div>
+                        <button class="add-to-cart">Уведомить</button>
+                    </div>
+                </div>
+                <div class="game-card coming-card">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfBSCuGWX4g1CQoDOoLeA0FG9awfkg0NW3hDn62HDrcg&s=10" alt="Call of Duty: Modern Warfare IV">
+                        <div class="coming-badge">Скоро</div>
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Шутер</div>
+                        <h3 class="game-title">Call of Duty: MW IV</h3>
+                        <div class="game-price">7 490 ₽</div>
+                        <button class="add-to-cart">Уведомить</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured">
+            <h2 class="section-title">Каталог игр</h2>
+            <div class="section-subtitle">Свежее пополнение</div>
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">Новые релизы</button>
+                <button class="filter-tab" data-filter="all">Все игры</button>
+                <button class="filter-tab" data-filter="ps5">PS5</button>
+                <button class="filter-tab" data-filter="ps4">PS4</button>
+            </div>
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="all">Все жанры</button>
+                <button class="category-tab" data-category="Шутер">Шутер</button>
+                <button class="category-tab" data-category="Спорт">Спорт</button>
+                <button class="category-tab" data-category="Гонки">Гонки</button>
+                <button class="category-tab" data-category="Приключение">Приключение</button>
+                <button class="category-tab" data-category="RPG">RPG</button>
+                <button class="category-tab" data-category="Экшен">Экшен</button>
+                <button class="category-tab" data-category="Хоррор">Хоррор</button>
+            </div>
+            <div class="games-grid">
+                <div class="game-card" data-platform="ps5" data-category="Шутер" data-price="6990">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZU8BR-hoz6PUhXDLz3dSLZmrCif-8KpH5Vgn2pbuUPw&s=10" alt="Call of Duty: Modern Warfare III">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Шутер</div>
+                        <h3 class="game-title">Call of Duty: Modern Warfare III</h3>
+                        <div class="game-price">6 990 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal1">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Спорт" data-price="5490">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6upNO06KTImeHJUphwtnLaiJB-uz2xb_WSusQ5m62kg&s=10" alt="EA Sports FC 24">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Спорт</div>
+                        <h3 class="game-title">EA Sports FC 24</h3>
+                        <div class="game-price">5 490 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal2">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Гонки" data-price="5990">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvnJqdTwSrZYRQZu3Ms11vhhqgEV7JFm28JnfO-g-UjQ&s=10" alt="Gran Turismo 7">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Гонки</div>
+                        <h3 class="game-title">Gran Turismo 7</h3>
+                        <div class="game-price">5 990 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal3">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Приключение" data-price="5790">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtA00Ng8xBTYVoDRKJHqe8UY_eWTNR85vKI9X09SpUCA&s=10" alt="God of War Ragnarök">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Приключение</div>
+                        <h3 class="game-title">God of War Ragnarök</h3>
+                        <div class="game-price">5 790 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal4">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="RPG" data-price="5490">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa7sTcTbDXqXdAOBIjnxHFyPKl-Brr2MjyAax2K75Vjw&s=10" alt="Elden Ring">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · RPG</div>
+                        <h3 class="game-title">Elden Ring</h3>
+                        <div class="game-price">5 490 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal5">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Шутер" data-price="0">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf-oW_vDEdru1oHHrIM9y4wkUoNyPioPTNb-OSIkrTAQ&s=10" alt="Fortnite">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Шутер</div>
+                        <h3 class="game-title">Fortnite</h3>
+                        <div class="game-price">Бесплатно</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal6">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Спорт" data-price="5290">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_05QoD9_gLcgZOjzXD7CP4ieZpOwwQHZ1izydbrl6Tg&s=10" alt="NBA 2K24">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Спорт</div>
+                        <h3 class="game-title">NBA 2K24</h3>
+                        <div class="game-price">5 290 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal7">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Экшен" data-price="6490">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9vKRS-IZv3ehzqwKwKeqFpOVdvKYCjVLo6EsrqOMq7A&s=10" alt="Spider-Man 2">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Экшен</div>
+                        <h3 class="game-title">Spider-Man 2</h3>
+                        <div class="game-price">6 490 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal8">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="RPG" data-price="2490">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLCoJfsMfW_e-nl5PCrWdyCeTpCZT821fWx0RAtxvJ4g&s=10" alt="The Witcher 3">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · RPG</div>
+                        <h3 class="game-title">The Witcher 3</h3>
+                        <div class="game-price">2 490 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal9">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Хоррор" data-price="4990">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Resident Evil 4">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Хоррор</div>
+                        <h3 class="game-title">Resident Evil 4</h3>
+                        <div class="game-price">4 990 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal10">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Спорт" data-price="6000">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt2EsubVEquQju-oUfWSfQDDs0XFWw9Ty27jHza2EXlw&s=10" alt="Resident Evil 4">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Спорт</div>
+                        <h3 class="game-title">EA Sports FC 26</h3>
+                        <div class="game-price">6 500 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal11">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Спорт" data-price="4990">
+                    <div class="game-image">
+                        <img src="https://image.api.playstation.com/vulcan/ap/rnd/202511/2815/9f860623ad39ab579d78a4decd82349083d4fe84eb941220.png" alt="Resident Evil 4">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Спорт</div>
+                        <h3 class="game-title">NHL 26</h3>
+                        <div class="game-price">3 990 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal12">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Хоррор" data-price="4990">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Resident Evil 4">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Хоррор</div>
+                        <h3 class="game-title">Resident Evil 4</h3>
+                        <div class="game-price">4 990 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal13">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Хоррор" data-price="4990">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Resident Evil 4">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Хоррор</div>
+                        <h3 class="game-title">Resident Evil 4</h3>
+                        <div class="game-price">4 990 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal14">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Хоррор" data-price="4990">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Resident Evil 4">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Хоррор</div>
+                        <h3 class="game-title">Resident Evil 4</h3>
+                        <div class="game-price">4 990 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal15">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+                <div class="game-card" data-platform="ps5" data-category="Хоррор" data-price="4990">
+                    <div class="game-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Resident Evil 4">
+                    </div>
+                    <div class="game-info">
+                        <div class="game-platform">PS5 · Хоррор</div>
+                        <h3 class="game-title">Resident Evil 4</h3>
+                        <div class="game-price">4 990 ₽</div>
+                        <button class="add-to-cart about-btn" data-modal-id="gameModal16">О игре</button>
+                        <button class="add-to-cart">Купить</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="about-content">
+                <h2 class="about-title">О нас</h2>
+                <p class="about-text">GAME//MODE — это ваш надежный магазин цифровых игр для PlayStation. Мы предлагаем широкий выбор игр для PS5 и PS4 по выгодным ценам с мгновенной доставкой кодов на вашу электронную почту.</p>
+                <div class="about-features">
+                    <div class="feature">
+                        <div class="feature-icon">⚡</div>
+                        <h3 class="feature-title">Мгновенная доставка</h3>
+                        <p class="feature-text">Коды приходят на почту сразу после оплаты</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🔒</div>
+                        <h3 class="feature-title">Безопасные платежи</h3>
+                        <p class="feature-text">Защищенные транзакции и гарантия качества</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🎮</div>
+                        <h3 class="feature-title">Широкий выбор</h3>
+                        <p class="feature-text">Тысячи игр для PS5 и PS4 в каталоге</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">GAME//MODE.STORES</div>
+            <div class="footer-tagline">игры для PlayStation</div>
+            <div class="footer-info">Цифровые коды · моментальная доставка</div>
+            <div class="footer-info">Автор : Омаров Абдулбасир Салбанович</div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h2>Корзина</h2>
+                <button class="close-cart" id="closeCart">✕</button>
+            </div>
+            <div class="cart-modal-body" id="cartItems">
+                <p class="empty-cart">Корзина пуста</p>
+            </div>
+            <div class="cart-modal-footer">
+                <div class="cart-total">Итого: <span id="cartTotal">0 ₽</span></div>
+                <button class="btn btn-primary" id="checkoutBtn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Modals -->
+    <div class="game-modal" id="gameModal1">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://newxboxone.ru/wp-content/uploads/2023/11/mwiii-ocm-tout.jpeg" alt="COD 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://coop-land.ru/uploads/posts/2023-08/1692340436_1.jpg" alt="COD 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3595270/8694e5cb8262343c867d8f8edb70526b19b49cf8/ss_8694e5cb8262343c867d8f8edb70526b19b49cf8.1920x1080.jpg?t=1778886604" alt="COD 3">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltcd20d153ae936cfd/64dbf42420099c63349b31f7/Feature_1_Campaign.png?imwidth=&imdensity=2" alt="COD 4">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2025/07/call-of-duty-modern-warfare-3-2011-soap-death-price-grieve.jpg?w=1600&h=1200&fit=crop" alt="COD 5">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://www.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/MWIII-PRESEASON-01-002.jpg" alt="COD 6">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://www.callofduty.com/content/dam/atvi/callofduty/cod-touchui/store/games/mw3/overview/Store_GamesPDP_Hero_Secondary02.png" alt="COD 7">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">Call of Duty: Modern Warfare III</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">6 990 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal2">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://appgreatstore.ru/upload/iblock/862/2mkhlnhzqzvbyro88to1guy4nrgftoep.webp" alt="FC 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://image.api.playstation.com/vulcan/ap/rnd/202406/1122/3904706a12599c8b7a71bca41a414e829046c704e74b8c9d.jpg" alt="FC 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://blog.playstation.com/tachyon/2023/07/f7e0e13c08bb54dd65030eeeca56daf130abdb14.jpg" alt="FC 3">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://100pristavok.ru/upload/iblock/bf4/5rwp0e9fv3g6skwjuxx9ymk69z918bns.jpg" alt="FC 4">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://cdn-m.sport24.ru/m/844c/ccd0/82fe/4655/836e/9d65/079b/dd13/1200_10000_max.webp" alt="FC 5">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7YnJ2_7TjjfsJFPxEcxKZGi_v_qS2USjChisgI-06SUYw76eFPi9_KlZf&s=10" alt="FC 6">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">EA Sports FC 24</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">5 490 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal3">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://i0.wp.com/waytoomany.games/wp-content/uploads/2022/03/Gran-Turismo%C2%AE-7_20220307224057.jpg?ssl=1" alt="GT 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://autosport.com.ru/files/news/2025/08/07/142944-0a9dfdb6-3959-48c9-8f1e-d6bd94422411.jpg" alt="GT 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkLSOrZDsRLG0b3BZKcOx2f0lf8c7Ij4C_Ec9mu-cLNc-G3jjfcEq5si3M&s=10" alt="GT 3">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://gamemag.ru/images/imagemanager/cache/44/e67e/44e67e_6a9d16eb-217a-50ac-85c4-2ee86ce80165.jpg" alt="GT 4">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://cdn.3dnews.ru/assets/external/illustrations/2022/03/10/1061722/Gran_Turismo_7_screenshot_onpage_3.jpg" alt="GT 5">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">Gran Turismo 7</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">5 990 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal4">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800" alt="GOW 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b2b0e?w=800" alt="GOW 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=800" alt="GOW 3">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800" alt="GOW 4">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1493711662062-fa541f7f3d24?w=800" alt="GOW 5">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800" alt="GOW 6">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">God of War Ragnarök</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">5 790 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal5">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800" alt="ER 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?w=800" alt="ER 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800" alt="ER 3">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="ER 4">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=800" alt="ER 5">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?w=800" alt="ER 6">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=800" alt="ER 7">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">Elden Ring</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">5 490 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal6">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800" alt="Fortnite 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b2b0e?w=800" alt="Fortnite 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=800" alt="Fortnite 3">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800" alt="Fortnite 4">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1493711662062-fa541f7f3d24?w=800" alt="Fortnite 5">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">Fortnite</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">Бесплатно</div>
+                <button class="btn btn-primary">Скачать</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal7">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800" alt="NBA 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800" alt="NBA 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=800" alt="NBA 3">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800" alt="NBA 4">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?w=800" alt="NBA 5">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800" alt="NBA 6">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">NBA 2K24</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">5 290 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal8">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://images.unsplash.com/photo-1635805737707-575885ab0820?w=800" alt="Spider 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?w=800" alt="Spider 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1605218427368-35d9e08e334f?w=800" alt="Spider 3">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1614728853913-1e22ba8b9c58?w=800" alt="Spider 4">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?w=800" alt="Spider 5">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1596727147705-54a9d6ed27e6?w=800" alt="Spider 6">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1628151016022-a188ef1c7868?w=800" alt="Spider 7">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">Spider-Man 2</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">6 490 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal9">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800" alt="Witcher 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?w=800" alt="Witcher 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800" alt="Witcher 3">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="Witcher 4">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=800" alt="Witcher 5">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">The Witcher 3</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">2 490 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal10">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=800" alt="RE4 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?w=800" alt="RE4 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=800" alt="RE4 3">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="RE4 4">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800" alt="RE4 5">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?w=800" alt="RE4 6">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">Resident Evil 4</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">4 990 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal11">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800" alt="FC26 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=800" alt="FC26 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800" alt="FC26 3">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?w=800" alt="FC26 4">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800" alt="FC26 5">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">EA Sports FC 26</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">6 500 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal12">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800" alt="NHL 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800" alt="NHL 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=800" alt="NHL 3">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800" alt="NHL 4">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?w=800" alt="NHL 5">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">NHL 26</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">3 990 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal13">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Game Image 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Game Image 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Game Image 3">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">Resident Evil 4 (копия)</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">4 990 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal14">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Game Image 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=110" alt="Game Image 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Game Image 3">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">Resident Evil 4 (копия 2)</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">4 990 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal15">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Game Image 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Game Image 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Game Image 3">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">Resident Evil 4 (копия 3)</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">4 990 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-modal" id="gameModal16">
+        <div class="game-modal-content">
+            <button class="close-game-modal" onclick="closeGameModal()">✕</button>
+            <div class="game-modal-video">
+                <div class="slideshow-container">
+                    <div class="slideshow-slide active">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrpN7jfITvUmY_pKLR5-7G3E54IxyOVcEPF7I3fLJpkg&s=10" alt="Game Image 1">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="" alt="Game Image 2">
+                    </div>
+                    <div class="slideshow-slide">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThMnoWIBwHH-XswX1DRuIjBRv9j5dWNdPC56xIoquWtA&s=10" alt="Game Image 3">
+                    </div>
+                </div>
+            </div>
+            <div class="game-modal-info">
+                <h2 class="game-modal-title">Resident Evil 4 (копия 4)</h2>
+                <p class="game-modal-description">ТЕКСТ ЗАГЛУШКА: Описание игры будет здесь</p>
+                <div class="game-modal-price">4 990 ₽</div>
+                <button class="btn btn-primary">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
